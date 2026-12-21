@@ -15,3 +15,11 @@ Edit data.js for sacred places and stories, app.js for functionality, and style.
 Every directory entry has a photograph or a clearly labeled related heritage image. All three stories have unique devotional illustrations; travel cards and itinerary stops have photography. Image attribution is available on every place/travel card, on the website's Image credits page, and in IMAGE-CREDITS.md. Artwork is illustrative. The Mani Parvat entry uses a photograph of associated Sugriv Kila, not verified imagery of Mani Parvat itself. Devkali's exact shrine identification is pending; Nandigram shows the Bharat Sarovar Aarti Kaksh. Replace these with confirmed local photographs when available.
 
 To update GitHub Pages, upload all files from this package into the repository root, including media.js and assets/places/. Keep the assets folder structure.
+
+## v1.2.0 — Stories archive
+- 65 bilingual stories with a dedicated deep-linkable hash page, spiritual significance, associated location, source and map search.
+- Category, language-independent keyword search and source-type filters.
+- Sources distinguish Valmiki Ramayana narrative (chapter numbers can vary by edition) from reported temple/regional traditions. Geographic links are devotional associations, not historical proof.
+- Story cards reuse locally stored place photography and labeled devotional artwork; imagery is not documentary evidence of epic events.
+- Scope: Ayodhya district and selected nearby sacred places (Makhauda Dham and Shravan Kshetra). Smaller stories can be added in stories.js.
+- Deploy: replace index.html, data.js, app.js, style.css and add stories.js at the repository root. Keep media.js, assets, .nojekyll and credits; the full ZIP includes them.
