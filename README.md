@@ -23,3 +23,11 @@ To update GitHub Pages, upload all files from this package into the repository r
 - Story cards reuse locally stored place photography and labeled devotional artwork; imagery is not documentary evidence of epic events.
 - Scope: Ayodhya district and selected nearby sacred places (Makhauda Dham and Shravan Kshetra). Smaller stories can be added in stories.js.
 - Deploy: replace index.html, data.js, app.js, style.css and add stories.js at the repository root. Keep media.js, assets, .nojekyll and credits; the full ZIP includes them.
+
+## v1.3.0 — Expanded sacred places directory
+- 93 total directory entries (18 featured on the homepage), with 65 existing stories preserved.
+- Added entries include temples, river ghats, kunds/wells, ashrams, religious heritage and published Chaurasi Kosi Parikrama stops in Ayodhya and adjoining Basti, Gonda and Ambedkar Nagar districts.
+- Source links on every new entry. Secondary or directory-only listings are marked for further research; exact addresses, access, opening hours and legends should be confirmed locally. Names that might refer to the same site are consolidated where apparent.
+- New categories and nearby-district filter. Newly linked places are available from relevant story detail pages.
+- For sites without a verified photograph, the UI explicitly uses representative artwork (not a photo of the named site). Existing photographic assets are retained.
+- To update from v1.2.0, replace index.html, app.js and style.css; add places-expanded.js. The full ZIP includes all files. No server or paid map service is required.

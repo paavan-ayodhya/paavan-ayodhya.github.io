@@ -71,3 +71,11 @@
 .story .photo-credit{font-size:10px}
 .story-detail-page aside .btn{display:inline-flex;max-width:100%;justify-content:center;text-align:center}
 @media(max-width:650px){.story-search-panel{grid-template-columns:1fr}.story-chips{grid-column:1}.story-large{aspect-ratio:16/10}.story-reading p{font-size:16px}.story-content .location{min-height:0}}
+
+/* Expanded directory: labelled artwork for locations without a verified photo. */
+.place-placeholder{position:relative;overflow:hidden}
+.place-placeholder img{object-fit:cover;filter:saturate(.75);object-position:center 48%}
+.place-placeholder.kund img,.place-placeholder.ghat img{object-position:center bottom}
+.place-placeholder.ashram img{object-position:left center}
+.placeholder-label{position:absolute;left:12px;bottom:12px;background:#321b13d9;color:white;border-radius:4px;padding:5px 9px;font-size:12px}
+.controls .chips{flex-wrap:wrap}
